@@ -1,3 +1,8 @@
+---
+description: AI ツール向けの共通コンテキスト。python-astropy-extension（astropy のカスタム単位・単位フォーマット・可視化・データ入出力を拡張するライブラリ）の概要、憲章の適用、uv による開発コマンド、AI ツールの担当、禁止事項を定める。
+read_when: セッション開始時、およびプロジェクト固有のルールを確認・追記するとき。
+---
+
 # AI_CONTEXT.md
 
 ## Project Overview
